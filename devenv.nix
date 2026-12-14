@@ -11,7 +11,7 @@
   env.GREET = "devenv";
 
   # https://devenv.sh/packages/
-  packages = [  ];
+  packages = [ ];
   languages.dotnet = {
     enable = true;
     package = pkgs.dotnet-sdk_10;
